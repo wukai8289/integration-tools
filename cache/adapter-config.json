@@ -1,0 +1,6 @@
+{
+  "endpoints": {},
+  "default_timeout": 30,
+  "retry_count": 3,
+  "headers": {}
+}
